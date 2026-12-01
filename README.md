@@ -1,1 +1,1 @@
-# line-ai-expense-tracker
+# ai-expense-secretary
